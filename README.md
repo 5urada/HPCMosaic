@@ -1,4 +1,4 @@
-HPCMosaic is a modern modular dashboard developed by High Performance Research Computing (HPRC) at Texas A&M University. It provides researchers with an intuitive graphical interface for interacting with high-performance computing clusters, reducing the complexity of system management.
+HPCMosaic is a modern modular dashboard developed by <REDACTED>. It provides researchers with an intuitive graphical interface for interacting with high-performance computing clusters, reducing the complexity of system management.
 
 To setup/install HPCMosiac, see the instructions below. If you have any questions, please contact us at help@hprc.tamu.edu. If you find any bugs, you are also welcome to create an issue in this repo.
 
@@ -7,7 +7,7 @@ It is a [Flask](http://flask.pocoo.org/) app for [the Passenger application serv
 The app stack consists of Flask, React, and Tailwind CSS.
 
 ## Cloning:
-> git clone https://github.com/tamu-edu/dor-hprc-HPCMosaic.git  
+> git clone <REDACTED>
 > git submodule init  
 > git submodule update  
 
@@ -19,7 +19,7 @@ Follow the prompts. You will have to set the cluster name for the dashboard, whi
 
 After running the setup script, the app should be ready to use.
 
-On TAMU clusters, all installations went smoothly so far, without any issues. If you face any issues when trying to install the app, please contact help@hprc.tamu.edu for help.
+On <REDACTED> clusters, all installations went smoothly so far, without any issues. If you face any issues when trying to install the app, please contact <REDACTED> for help.
 
 ## To have changes propogate to dashboard
 After modifying code within the project, execute:
